@@ -68,6 +68,9 @@ DOMAIN-SUFFIX,dart.dev
 DOMAIN-SUFFIX,pub.dev
 
 DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripe.network
 DOMAIN-KEYWORD,google
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,openai.com
